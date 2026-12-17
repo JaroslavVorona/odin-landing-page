@@ -1,0 +1,40 @@
+/* BUTTONS: #3b82f6 */
+/* QUOTE SECTION: #e4e7eb*/
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #1f2937;
+    font-family: Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 24px;
+    color: #f9faf8;
+    font-weight: bold;
+}
+
+nav {
+    margin: 0 120px;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    display: flex;
+    gap: 32px;
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+ul {
+    list-style-type: none;
+}
